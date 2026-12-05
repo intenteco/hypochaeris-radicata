@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-hypochaeris-radicata",
+      "url": "https://id.biodiversity.org.au/node/apni/2907368",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Hypochaeris radicata"
+    },
+    {
+      "id": "gbif-hypochaeris-radicata",
+      "url": "https://www.gbif.org/species/3093702",
+      "kind": "page",
+      "title": "GBIF - Hypochaeris radicata L."
+    },
+    {
+      "id": "ala-hypochaeris-radicata",
+      "url": "https://bie.ala.org.au/search?q=Hypochaeris+radicata",
+      "kind": "page",
+      "title": "ALA species page search - Hypochaeris radicata"
+    },
+    {
+      "id": "vicflora-hypochaeris-radicata",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Hypochaeris+radicata",
+      "kind": "page",
+      "title": "VicFlora - Hypochaeris radicata"
+    },
+    {
+      "id": "plantnet-hypochaeris-radicata",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Hypochaeris+radicata",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Hypochaeris radicata"
+    },
+    {
+      "id": "austraits-hypochaeris-radicata",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-hypochaeris-radicata",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Hypochaeris%20radicata%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}
